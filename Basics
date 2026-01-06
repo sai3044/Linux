@@ -1,3 +1,6 @@
 ls -l
 cat>filename and then ctrl+d
-mkdir "dir name"---> dir create 
+mkdir "dir name"---> dir create
+2nd class
+cp <source file> <destination file>---->copying of files 
+cp -r <source dir> <destination dir>--->copying of dir
