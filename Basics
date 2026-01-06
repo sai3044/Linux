@@ -4,3 +4,8 @@ mkdir "dir name"---> dir create
 2nd class
 cp <source file> <destination file>---->copying of files 
 cp -r <source dir> <destination dir>--->copying of dir
+3rd class
+mv <source> <destination> ---> (moving or renaming a file/dir)
+rm <filename> --->delete file
+rmdir <dir location> --->remove dir when empty 
+rm -r <dir location> --> remove dir not empty 
