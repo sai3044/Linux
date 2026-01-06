@@ -1,0 +1,3 @@
+ls -l
+cat>filename and then ctrl+d
+mkdir "dir name"---> dir create 
